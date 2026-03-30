@@ -80,7 +80,7 @@ with st.sidebar:
 """)
     
     st.markdown("---")
-    st.markdown("**GitHub:** [View Source Code](https://github.com/saurabh12nxf/renaissance-ocr-demo)")
+    st.markdown("**GitHub:** [View Source Code](https://github.com/saurabh12nxf/RenAIssance_POC)")
     
     st.markdown("---")
     st.header("ℹ️ About")
@@ -319,6 +319,6 @@ st.markdown("---")
 st.markdown("""
 <div style='text-align: center; color: #666;'>
     <p>Historical OCR Demo | Built with Streamlit & Tesseract</p>
-    <p>© 2025 Saurabh Singh | <a href='https://github.com/saurabh12nxf'>GitHub</a> | <a href='https://linkedin.com/in/saurabh-singh-1696292ab'>LinkedIn</a></p>
+    <p>© 2025 Saurabh Singh | <a href='https://github.com/saurabh12nxf/RenAIssance_POC'>GitHub</a> | <a href='https://www.linkedin.com/in/saurabh-singh-1696292ab/'>LinkedIn</a></p>
 </div>
 """, unsafe_allow_html=True)

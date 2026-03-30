@@ -13,7 +13,7 @@ This demo showcases OCR technology applied to historical Spanish documents, iden
 
 ## 🚀 Live Demo
 
-**Try it now:** [https://renaissance-ocr-demo.streamlit.app](https://your-app-url)
+**Try it now:** [https://renaissancepoc-wldq4mt5vedcjymhcscngy.streamlit.app/](https://renaissancepoc-wldq4mt5vedcjymhcscngy.streamlit.app/)
 
 ## ✨ Features
 
@@ -49,8 +49,8 @@ This demo showcases OCR technology applied to historical Spanish documents, iden
 
 ```bash
 # Clone repository
-git clone https://github.com/saurabh12nxf/renaissance-ocr-demo.git
-cd renaissance-ocr-demo
+git clone https://github.com/saurabh12nxf/RenAIssance_POC.git
+cd RenAIssance_POC
 
 # Install dependencies
 pip install -r requirements.txt
@@ -104,7 +104,8 @@ This demo validates a technical approach for improving OCR on historical documen
 
 - **Email:** saurabhsingh050806@gmail.com
 - **GitHub:** [@saurabh12nxf](https://github.com/saurabh12nxf)
-- **LinkedIn:** [Saurabh Singh](https://linkedin.com/in/saurabh-singh-1696292ab)
+- **LinkedIn:** [Saurabh Singh](https://www.linkedin.com/in/saurabh-singh-1696292ab/)
+- **Project Repository:** [RenAIssance_POC](https://github.com/saurabh12nxf/RenAIssance_POC)
 
 ## 📄 License
 
